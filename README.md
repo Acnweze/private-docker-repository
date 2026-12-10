@@ -174,17 +174,25 @@ This was a local learning setup using an HTTP registry endpoint on loopback, not
 
 ## Screenshots
 
-Screenshots can be added to a `screenshots/` directory and linked here. They have not been uploaded in this commit.
+The following screenshots provide visual evidence of the repository setup and the end-to-end Docker image workflow.
 
-Suggested evidence filenames:
+### Repository and Nexus setup
 
-- `nexus-local-container-running.png`
-- `nexus-local-dashboard-login.png`
-- `nexus-docker-registry-api-verified.png`
-- `nexus-docker-login-success.png`
-- `nexus-redis-image-push-success.png`
-- `nexus-redis-image-visible.png`
-- `nexus-redis-image-pull-success.png`
+![GitHub repository](new%20repository.png)
+
+![Nexus user created](nexus%20user%20created.png)
+
+### Registry connectivity and image publishing
+
+![Docker registry API verification](nexus-docker-registry-api-verified.png)
+
+![Redis image visible in the Nexus hosted repository](docker-hosted%20redis%20image.png)
+
+![Redis image push succeeded](nexus-redis-image-push-success.png)
+
+### Image retrieval
+
+![Redis image pull succeeded](nexus-redis-image-pull-success.png)
 
 ## Cleanup
 
